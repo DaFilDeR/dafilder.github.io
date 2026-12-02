@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Google Calendar (calendar-only) for OpenClaw</title>
+<meta name="description" content="A least-privilege Google Calendar plugin for self-hosted OpenClaw assistants: calendar events only, read-only by default.">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body><main>
+<nav><a href="/">Home</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms</a></nav>
+<h1>Google Calendar (calendar-only) for OpenClaw</h1>
+<p class="lead">Lets your self-hosted <a href="https://openclaw.ai">OpenClaw</a> assistant read your Google Calendar - and, only if you allow it, add or move events - without access to anything else in your Google account.</p>
+
+<h2>What it does</h2>
+<p>You ask your assistant things like <em>"What's on tomorrow?"</em> or <em>"Am I free Friday afternoon?"</em>. The plugin looks up your calendar on your behalf and the assistant answers. If you enable it, the assistant can also create or change events when you ask it to.</p>
+
+<h2>How it protects you</h2>
+<table>
+  <tr><th>Google access requested</th><td>Calendar events only: <code>calendar.events.readonly</code> (default) or <code>calendar.events</code>. Never Gmail, Drive, Docs, contacts or account settings.</td></tr>
+  <tr><th>Default</th><td>Read-only, main calendar only. Deleting events and inviting other people are switched off unless the owner enables them.</td></tr>
+  <tr><th>Where it runs</th><td>Entirely on the user's own OpenClaw installation. It talks directly to Google's Calendar API - there is no server operated by the developer in between.</td></tr>
+  <tr><th>Your login</th><td>Stored only on your own machine and can be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</td></tr>
+</table>
+
+<h2>How you connect it</h2>
+<ol>
+  <li>Install the plugin in your OpenClaw.</li>
+  <li>Ask your assistant about your calendar - it replies with a Google sign-in link.</li>
+  <li>Sign in, allow calendar access, and paste the address you land on back into the chat.</li>
+</ol>
+
+<footer>
+  <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms</a> ·
+  Contact: <a href="https://github.com/DaFilDeR/dafilder.github.io/issues">GitHub issues</a>
+</footer>
+</main></body>
+</html>

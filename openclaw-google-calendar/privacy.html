@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy policy - Google Calendar (calendar-only) for OpenClaw</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body><main>
+<nav><a href="/">Home</a><a href="./">Google Calendar for OpenClaw</a><a href="terms.html">Terms</a></nav>
+<h1>Privacy policy</h1>
+<p class="lead">Google Calendar (calendar-only) for OpenClaw · last updated 2 December 2026</p>
+
+<h2>Summary</h2>
+<p>This plugin runs on your own OpenClaw installation. It reads (and, if you enable it, changes) your Google Calendar events so your assistant can answer your requests. Your calendar data and your Google login are never sent to the developer, never sold, and never used for advertising.</p>
+
+<h2>Data the plugin accesses</h2>
+<ul>
+  <li><strong>Google Calendar events</strong> of the calendars the installation is configured to use (titles, times, locations, descriptions, attendee addresses and response status), via the Google Calendar API scope <code>calendar.events.readonly</code> or, in read/write mode, <code>calendar.events</code>.</li>
+  <li>No other Google data: no Gmail, Drive, Docs, contacts, profile or account settings.</li>
+</ul>
+
+<h2>How the data is used</h2>
+<ul>
+  <li>Only to fulfil requests you make to your own assistant, such as showing upcoming events or creating an event you asked for.</li>
+  <li>Event data you ask about is passed to the AI model configured in <em>your</em> OpenClaw installation so it can answer. If that installation uses a hosted model provider (for example Anthropic or OpenAI), that provider's terms and privacy policy apply to that processing. A local model keeps the data on your own hardware.</li>
+  <li>It is not used for advertising, profiling, or training AI models by the developer, and is not sold or transferred to anyone else.</li>
+</ul>
+
+<h2>Where data is stored</h2>
+<ul>
+  <li>The OAuth token that lets the plugin access your calendar is stored only on the machine running your OpenClaw, in a file readable only by its owner.</li>
+  <li>The developer of this plugin operates no server and receives no data from it.</li>
+  <li>Conversation history in your OpenClaw (which may include calendar details you asked about) is stored by your own OpenClaw installation under its settings.</li>
+</ul>
+
+<h2>Google API Services User Data Policy</h2>
+<p>The use and transfer of information received from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Your control</h2>
+<ul>
+  <li>Revoke access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+  <li>Deleting the token file or uninstalling the plugin removes stored access from your installation.</li>
+</ul>
+
+<h2>Changes and contact</h2>
+<p>Changes to this policy are published on this page with a new date. Questions: <a href="https://github.com/DaFilDeR/dafilder.github.io/issues">GitHub issues</a> or the support e-mail shown on the Google consent screen.</p>
+</main></body>
+</html>
